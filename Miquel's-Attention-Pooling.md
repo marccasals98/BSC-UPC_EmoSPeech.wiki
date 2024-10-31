@@ -8,4 +8,4 @@ where $u\in\mathbb{R}^E$ is a trainable parameter initialized with the Xavier in
     $$c = \sum_{t=1}^{T} w_t h_t$$
 
 
-The vector $c$ encapsulates the relevant information of the features extracted in the text and speech systems. This approach is computationally more efficient compared to the general Attention mechanism, where the key, query, and values are calculated.  This characteristic is especially convenient for this system due to the scarce data provided. Figure \ref{fig:attention-pooling} demonstrates graphically the functioning of the attention pooling mechanism. 
+The vector $c$ encapsulates the relevant information of the features extracted in the text and speech systems. This approach is computationally more efficient compared to the general Attention mechanism, where the key, query, and values are calculated.  This characteristic is especially convenient for this system due to the scarce data provided.
